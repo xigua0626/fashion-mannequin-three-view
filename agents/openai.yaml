@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fashion Mannequin Three View"
+  short_description: "Create consistent 16:9 mannequin apparel three-view sheets"
+  default_prompt: "Use $fashion-mannequin-three-view to turn uploaded fashion product references into a consistent 16:9 white-background mannequin three-view prompt."
